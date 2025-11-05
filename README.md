@@ -59,7 +59,7 @@ Languages: PHP
 
 ## 💡 Stack
 <p>
-  <img src="https://skillicons.dev/icons?i=laravel,php,postgres,redis,docker,kubernetes,nginx,linux&theme=dark"/>
+  <img src="https://skillicons.dev/icons?i=laravel,django,php,python,postgres,docker,nginx,linux&theme=dark"/>
 </p>
 
 ---
